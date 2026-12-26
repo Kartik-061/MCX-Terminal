@@ -6,7 +6,7 @@ Forward paper-trading incubation of an intraday opening-range breakout on MCX Cr
 
 ## Forward record
 
-Incubation started 2026-11-09 with Rs 9,00,000 nominal capital. As of 2026-11-12: 5 trades, all stop-outs, NAV -2.09%. The pre-defined review point is 100 forward trades.
+Incubation started 2026-11-09 with Rs 9,00,000 nominal capital. As of 2026-12-24 (v1.0 shakedown): 25 trades, 6 wins, net -Rs 11,071. Paused after six straight losses; a code-level halt is tested but not yet deployed. The pre-defined review point is 100 forward trades.
 
 ## Open issues (not yet resolved)
 
