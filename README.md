@@ -2,7 +2,7 @@
 
 Forward paper-trading incubation of an intraday opening-range breakout on MCX Crude Oil and Natural Gas.
 
-> **Status:** paper trading only; no real capital is connected. The edge is **unproven**: the backtest (108 trades over 128 sessions) has t = 1.42, and its parameters were tuned on the same sample. Not investment advice.
+> **Status:** The edge is **unproven**: the backtest of the live rule set (128 sessions, 90 trades) has t = 0.37 (p = 0.71), and its parameters were tuned on the same sample. Not investment advice.
 
 ## Forward record
 
